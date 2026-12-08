@@ -3,6 +3,7 @@
   <url>
     <loc>https://doshermanos.art/</loc>
     <lastmod>2026-12-08</lastmod>
+    <image:image><image:loc>https://doshermanos.art/images/eurotour/mural.jpg</image:loc></image:image>
     <image:image><image:loc>https://doshermanos.art/images/inter-02.jpg</image:loc></image:image>
   </url>
   <url>
@@ -23,10 +24,10 @@
     <image:image><image:loc>https://doshermanos.art/images/catalogo/obra-13.jpg</image:loc></image:image>
     <image:image><image:loc>https://doshermanos.art/images/catalogo/obra-14.jpg</image:loc></image:image>
     <image:image><image:loc>https://doshermanos.art/images/eurotour/mural.jpg</image:loc></image:image>
-    <image:image><image:loc>https://doshermanos.art/images/eurotour/mascara.jpg</image:loc></image:image>
-    <image:image><image:loc>https://doshermanos.art/images/eurotour/muro-rod.jpg</image:loc></image:image>
-    <image:image><image:loc>https://doshermanos.art/images/eurotour/crew-bn.jpg</image:loc></image:image>
-    <image:image><image:loc>https://doshermanos.art/images/eurotour/noche.jpg</image:loc></image:image>
     <image:image><image:loc>https://doshermanos.art/images/eurotour/mural-bn.jpg</image:loc></image:image>
+    <image:image><image:loc>https://doshermanos.art/images/eurotour/muro-rod.jpg</image:loc></image:image>
+    <image:image><image:loc>https://doshermanos.art/images/eurotour/paris-mural.jpg</image:loc></image:image>
+    <image:image><image:loc>https://doshermanos.art/images/eurotour/paris-bn.jpg</image:loc></image:image>
+    <image:image><image:loc>https://doshermanos.art/images/eurotour/paris-vertical.jpg</image:loc></image:image>
   </url>
 </urlset>

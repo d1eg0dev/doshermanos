@@ -4,398 +4,279 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dos Hermanos · Pintura, fotografía y art dealer en México | Rodrigo Moreno y Diego Larios</title>
-<meta name="description" content="Dos Hermanos: pintura de Rodrigo Moreno (@rodddfuture), fotografía y curaduría de Diego Larios (@foreverrjung). Somos art dealers: compra obra original o mueve la tuya con nosotros. México y el mundo.">
+<meta name="description" content="Dos Hermanos: pintura de Rodrigo Moreno (@rodddfuture), fotografía y curaduría de Diego Larios (@foreverrjung). Somos art dealers: compra obra original 1/1 o mueve la tuya con nosotros. México y el mundo.">
 <link rel="canonical" href="https://doshermanos.art/">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#0A0A0A">
+<meta name="theme-color" content="#0B0B0B">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dos Hermanos">
 <meta property="og:locale" content="es_MX">
 <meta property="og:url" content="https://doshermanos.art/">
 <meta property="og:title" content="Dos Hermanos — pintura, fotografía y art dealer">
-<meta property="og:description" content="Pintura de Rodrigo Moreno, fotografía de Diego Larios. Compra obra original o mueve la tuya con nosotros.">
-<meta property="og:image" content="https://doshermanos.art/images/inter-02.jpg">
+<meta property="og:description" content="Pintura de Rodrigo Moreno, fotografía de Diego Larios. Compra obra original 1/1 o mueve la tuya con nosotros.">
+<meta property="og:image" content="https://doshermanos.art/images/eurotour/mural.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [{"@type": ["ArtGallery", "Organization"], "@id": "https://doshermanos.art/#org", "name": "Dos Hermanos", "url": "https://doshermanos.art/", "description": "Espacio multidisciplinario y art dealer en México: pintura de Rodrigo Moreno, fotografía y curaduría de Diego Larios, y venta de obra de artistas independientes.", "image": "https://doshermanos.art/images/inter-02.jpg", "telephone": "+52 312 241 1693", "address": {"@type": "PostalAddress", "addressRegion": "Colima", "addressCountry": "MX"}, "areaServed": ["MX", "Worldwide"], "founder": [{"@id": "https://doshermanos.art/#rodrigo"}, {"@id": "https://doshermanos.art/#diego"}], "sameAs": ["https://www.instagram.com/rodddfuture/", "https://www.instagram.com/foreverrjung/"], "contactPoint": {"@type": "ContactPoint", "telephone": "+52 312 241 1693", "contactType": "sales", "availableLanguage": ["es", "en"]}, "knowsAbout": ["pintura", "fotografía", "curaduría", "art dealer", "venta de arte"]}, {"@type": "Person", "@id": "https://doshermanos.art/#rodrigo", "name": "Rodrigo Moreno", "alternateName": "rodddfuture", "jobTitle": "Pintor", "sameAs": ["https://www.instagram.com/rodddfuture/"]}, {"@type": "Person", "@id": "https://doshermanos.art/#diego", "name": "Diego Larios", "alternateName": "foreverrjung", "jobTitle": "Fotógrafo y curador", "sameAs": ["https://www.instagram.com/foreverrjung/"]}, {"@type": "WebSite", "@id": "https://doshermanos.art/#web", "url": "https://doshermanos.art/", "name": "Dos Hermanos", "inLanguage": "es", "publisher": {"@id": "https://doshermanos.art/#org"}}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800;900&display=swap" rel="stylesheet">
 <style>
-:root{
-  --black:#0A0A0A;
-  --white:#F4F3F0;
-  --grey:#8E8E8E;
-  --dim:#4F4F4F;
-  --line:#1F1F1F;
-  --lineW:#D8D6D1;
-  --sans:'Helvetica Neue',Helvetica,'Inter',Arial,sans-serif;
-}
+:root{--k:#0B0B0B;--p:#EFECE6;--p2:#E4E0D8;--w:#fff;--mid:#7A766F;--red:#E4251B;--f:'Inter Tight','Helvetica Neue',Helvetica,Arial,sans-serif}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--white);color:var(--black);font-family:var(--sans);font-weight:300;line-height:1.65;-webkit-font-smoothing:antialiased}
-img{display:block;width:100%;height:auto}
+body{background:var(--p);color:var(--k);font-family:var(--f);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1380px;margin:0 auto;padding:0 44px}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity 1.1s ease,transform 1.1s ease}
+.wrap{max-width:1440px;margin:0 auto;padding:0 32px}
+.q{font-size:11px;font-weight:600;letter-spacing:.12em}
+.mid{color:var(--mid)}
+.tick{background:var(--k);color:var(--p);overflow:hidden;white-space:nowrap;font-size:11px;font-weight:600;letter-spacing:.14em;padding:9px 0}
+.tick div{display:inline-block;animation:run 40s linear infinite;padding-left:100%}
+@keyframes run{to{transform:translateX(-100%)}}
+nav{position:sticky;top:0;z-index:50;background:rgba(239,236,230,.92);backdrop-filter:blur(8px);border-bottom:1.5px solid var(--k)}
+.nav-in{display:flex;justify-content:space-between;align-items:center;height:58px;gap:20px}
+.wm{font-weight:900;font-size:17px;letter-spacing:-.04em}
+.links{display:flex;gap:24px;font-size:11px;font-weight:600;letter-spacing:.12em}
+.links a:hover{color:var(--red)}
+.links .shop{color:var(--red)}
+/* hero */
+.hero{padding:56px 0 0;border-bottom:1.5px solid var(--k)}
+.hero .tags{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.hero h1{font-weight:900;text-transform:uppercase;letter-spacing:-.07em;line-height:.8;font-size:clamp(4rem,16.5vw,17rem);margin:26px 0 30px}
+.hero h1 span{display:block}
+.hero h1 .r{color:var(--red)}
+.hero-row{display:grid;grid-template-columns:1.1fr 1fr;gap:0;border-top:1.5px solid var(--k)}
+.hero-row p{padding:30px 32px 34px 0;font-size:clamp(1.1rem,1.8vw,1.45rem);line-height:1.35;font-weight:500;letter-spacing:-.015em;border-right:1.5px solid var(--k)}
+.hero-row div{padding:30px 0 34px 32px;display:flex;gap:10px;flex-wrap:wrap;align-content:center}
+.hero-img{position:relative}
+.hero-img img{width:100%;height:min(70vh,680px);object-fit:cover;object-position:50% 45%}
+.hero-img figcaption{position:absolute;left:32px;bottom:18px;font-size:10px;font-weight:800;letter-spacing:.12em;background:var(--p);padding:3px 7px}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:1.5px solid var(--k);background:transparent;color:var(--k);font:inherit;font-size:11px;font-weight:800;letter-spacing:.12em;padding:13px 20px;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.btn:hover{background:var(--k);color:var(--p)}
+.btn.solid{background:var(--k);color:var(--p)}
+.btn.solid:hover{background:var(--red);border-color:var(--red);color:#fff}
+.dark .btn{border-color:var(--p);color:var(--p)}
+.dark .btn:hover{background:var(--p);color:var(--k)}
+.dark .btn.solid{background:var(--red);border-color:var(--red);color:#fff}
+.dark .btn.solid:hover{background:var(--p);border-color:var(--p);color:var(--k)}
+/* sections */
+.sec{padding:90px 0;border-bottom:1.5px solid var(--k)}
+.dark{background:var(--k);color:var(--p);border-bottom:none}
+.head{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin-bottom:46px}
+.head .n{font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--red)}
+h2{font-size:clamp(2.2rem,6vw,5.4rem);font-weight:900;letter-spacing:-.06em;line-height:.88}
+h2 em{font-style:normal;color:var(--red)}
+h3{font-size:1.6rem;font-weight:900;letter-spacing:-.035em;line-height:1.05}
+.body{font-size:16.5px;line-height:1.7;color:#3d3a36;max-width:58ch}
+.body+.body{margin-top:16px}
+.body b{color:var(--k);font-weight:600}
+.dark .body{color:#bdb9b2}.dark .body b{color:var(--p)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.fig{position:relative;background:var(--p2)}
+.fig img{width:100%;height:auto}
+.fig figcaption,.cap{margin-top:12px;font-size:10.5px;font-weight:600;letter-spacing:.12em;color:var(--mid)}
+.list{list-style:none;margin-top:30px;border-top:1.5px solid var(--k)}
+.list li{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:15px 0;border-bottom:1.5px solid var(--k);font-size:15px;color:#3d3a36}
+.list li b{font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--k);padding-top:2px}
+.dark .list,.dark .list li{border-color:#2b2b2b}.dark .list li{color:#bdb9b2}.dark .list li b{color:var(--p)}
+.acts{margin-top:30px;display:flex;gap:10px;flex-wrap:wrap}
+/* shop */
+.shop-b{background:var(--k);color:var(--p);padding:80px 0 90px}
+.shop-b .mk{width:min(80vw,760px);height:auto}
+.shop-b .top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.shop-b .top b{font-weight:900;font-size:clamp(1.4rem,3.6vw,3rem);letter-spacing:-.04em;color:var(--red)}
+.shop-b .meta{margin-top:18px;color:#9a968f}
+.thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:44px 0 34px}
+.thumbs a{background:#1a1a1a;aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;padding:18px;overflow:hidden}
+.thumbs img{max-height:100%;width:auto;object-fit:contain;transition:transform .5s cubic-bezier(.2,.7,.3,1)}
+.thumbs a:hover img{transform:scale(1.04)}
+/* cards two */
+.two{display:grid;grid-template-columns:1fr 1fr;border-top:1.5px solid var(--k)}
+.two>div{padding:40px 40px 46px 0}
+.two>div+div{padding:40px 0 46px 40px;border-left:1.5px solid var(--k)}
+.two .who{font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--mid);margin:8px 0 18px}
+/* intersección */
+.inter{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.inter figure{background:var(--p2);aspect-ratio:1;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.inter img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.3,1)}
+.inter figure:hover img{transform:scale(1.03)}
+.inter h3{font-size:1.15rem;margin-top:14px}
+/* bóvedas */
+.vaults{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:40px 0 50px}
+.vault{border:1.5px solid #2b2b2b;aspect-ratio:16/9;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;text-align:center;padding:20px;transition:border-color .3s}
+.vault:hover{border-color:var(--red)}
+.vault .st{font-size:10px;font-weight:800;letter-spacing:.14em;color:var(--red)}
+.vault .nm{font-size:clamp(1.2rem,2.4vw,1.9rem);font-weight:900;letter-spacing:-.035em}
+.vault .cnt{font-size:10.5px;font-weight:600;letter-spacing:.12em;color:#9a968f}
+/* contacto */
+.contacts{display:grid;grid-template-columns:1fr 1fr;border-top:1.5px solid var(--k);margin-top:10px}
+.contacts>div{padding:36px 36px 40px 0}
+.contacts>div+div{padding:36px 0 40px 36px;border-left:1.5px solid var(--k)}
+.contacts .big{display:block;margin:10px 0 6px;font-size:clamp(1.5rem,3.2vw,2.6rem);font-weight:900;letter-spacing:-.045em}
+.contacts .big:hover{color:var(--red)}
+footer{background:var(--k);color:#b9b5ae;padding:60px 0 40px}
+footer .wm{color:var(--p);font-size:clamp(2.6rem,9vw,8rem);line-height:.85;text-transform:uppercase;letter-spacing:-.07em}
+footer .f-in{margin-top:44px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:11px;font-weight:600;letter-spacing:.12em}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s ease}
 .reveal.in{opacity:1;transform:none}
-
-.dark{background:var(--black);color:var(--white)}
-.dark .kick{color:var(--grey)}
-.kick{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--dim);font-weight:500}
-.num{font-size:11px;letter-spacing:.2em;color:var(--grey);font-weight:400}
-h2{font-weight:400;font-size:clamp(1.9rem,4.6vw,3.4rem);line-height:1.06;letter-spacing:-.03em;text-transform:lowercase}
-h3{font-weight:400;font-size:clamp(1.25rem,2.2vw,1.75rem);line-height:1.12;letter-spacing:-.02em;text-transform:lowercase}
-p.body{font-size:16.5px;line-height:1.85;color:var(--dim);max-width:56ch}
-.dark p.body{color:#B4B2AD}
-p.body + p.body{margin-top:18px}
-p.body b{font-weight:400;color:var(--black)}
-.dark p.body b{color:var(--white)}
-
-nav{position:fixed;inset:0 0 auto 0;z-index:100;padding:22px 0;mix-blend-mode:difference}
-.nav-in{max-width:1380px;margin:0 auto;padding:0 44px;display:flex;justify-content:space-between;gap:26px}
-.nav-in a,.nav-in span{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:#fff;font-weight:400}
-.nav-links{display:flex;gap:28px}
-
-header{min-height:100vh;background:var(--black);color:var(--white);
-  display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:130px 40px 70px;position:relative}
-.mark{font-weight:700;letter-spacing:-.055em;line-height:.82;font-size:clamp(3.4rem,17vw,15rem);text-transform:lowercase}
-.mark span{display:block}
-.mark .b{font-weight:300}
-.tagline{margin-top:52px;font-size:11px;letter-spacing:.44em;text-transform:uppercase;color:var(--grey)}
-.arrow{position:absolute;bottom:44px;left:50%;transform:translateX(-50%);font-size:11px;letter-spacing:.3em;color:var(--dim)}
-
-.index{padding:96px 0;border-bottom:1px solid var(--lineW)}
-.idx{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--lineW);margin-top:40px}
-.idx a{padding:30px 24px 30px 0;border-right:1px solid var(--lineW);display:block;transition:opacity .3s}
-.idx a:last-child{border-right:none;padding-right:0}
-.idx a:hover{opacity:.55}
-.idx .n{font-size:11px;letter-spacing:.2em;color:var(--grey)}
-.idx .t{margin-top:12px;font-size:clamp(1.05rem,1.9vw,1.45rem);letter-spacing:-.02em;text-transform:lowercase}
-
-.sec{padding:110px 0}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
-.split.flip .fig{order:2}
-.fig figcaption{margin-top:16px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--grey);line-height:1.7}
-.author{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--grey);margin-bottom:24px}
-
-.svc{list-style:none;margin-top:34px;border-top:1px solid var(--lineW)}
-.dark .svc{border-color:var(--line)}
-.svc li{display:flex;gap:22px;padding:18px 0;border-bottom:1px solid var(--lineW);font-size:15.5px;color:var(--dim)}
-.dark .svc li{border-color:var(--line);color:#B4B2AD}
-.svc li b{font-weight:400;color:var(--black);flex-shrink:0;min-width:104px;text-transform:lowercase}
-.dark .svc li b{color:var(--white)}
-.btn{display:inline-block;margin-top:34px;border:1px solid var(--black);color:var(--black);
-  font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;padding:15px 34px;transition:all .3s}
-.btn:hover{background:var(--black);color:var(--white)}
-.dark .btn{border-color:var(--white);color:var(--white)}
-.dark .btn:hover{background:var(--white);color:var(--black)}
-.ig{margin-top:22px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--grey)}
-
-.inter{padding:110px 0}
-.inter-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:60px}
-.inter-c figure{overflow:hidden;background:#151515}
-.inter-c img{transition:transform 1.2s cubic-bezier(.2,.7,.3,1)}
-.inter-c:hover img{transform:scale(1.04)}
-.inter-c .t{margin-top:18px;font-size:1.05rem;text-transform:lowercase;letter-spacing:-.01em}
-.inter-c .m{margin-top:6px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--grey)}
-
-/* BÓVEDAS CERRADAS */
-.bov{padding:120px 0}
-.vaults{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:56px}
-.vault{border:1px solid var(--line);aspect-ratio:16/10;position:relative;
-  display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;
-  transition:border-color .5s,background .5s}
-.vault:hover{border-color:var(--grey)}
-.vault .st{font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--dim)}
-.vault .nm{font-size:clamp(1.1rem,2.2vw,1.6rem);text-transform:lowercase;letter-spacing:-.02em;text-align:center;padding:0 20px}
-.vault .cnt{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--grey)}
-.bov-cta{margin-top:70px;padding-top:56px;border-top:1px solid var(--line);
-  display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
-.bov-cta h3{margin-bottom:14px}
-
-.cont{padding:120px 0 100px;text-align:center}
-.cont h2{margin-bottom:24px}
-.cont p.body{margin:0 auto}
-.mails{margin-top:48px;display:flex;justify-content:center;gap:60px;flex-wrap:wrap}
-.mail-c{text-align:center}
-.mail-c .who{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--grey)}
-.mail-c a{display:block;margin-top:12px;font-size:clamp(1rem,1.9vw,1.3rem);letter-spacing:-.01em;
-  border-bottom:1px solid var(--line);padding-bottom:7px;transition:border-color .3s}
-.mail-c a:hover{border-color:currentColor}
-
-footer{padding:44px 0;border-top:1px solid var(--line)}
-.f-in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
-
-@media(max-width:1050px){
-  .idx{grid-template-columns:1fr 1fr}
-  .idx a{border-bottom:1px solid var(--lineW)}
-  .idx a:nth-child(2){border-right:none;padding-right:0}
-  .split{grid-template-columns:1fr;gap:44px}
-  .split.flip .fig{order:0}
-  .inter-grid{grid-template-columns:1fr 1fr}
-  .bov-cta{grid-template-columns:1fr;gap:40px}
-}
-@media(max-width:680px){
-  .wrap,.nav-in{padding:0 20px}
-  .nav-links{display:none}
-  .sec,.inter,.bov,.index,.cont{padding:64px 0}
-  .idx{grid-template-columns:1fr}
-  .idx a{border-right:none;padding-right:0}
-  .inter-grid,.vaults{grid-template-columns:1fr;gap:44px}
-  .vaults{gap:18px}
-  header{padding:110px 20px 64px}
-  .tagline{margin-top:36px;letter-spacing:.3em;font-size:10px}
-  .mails{gap:38px}
-}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+@media(max-width:1050px){.split,.two,.contacts,.hero-row{grid-template-columns:1fr}.two>div,.two>div+div,.contacts>div,.contacts>div+div{padding:30px 0;border-left:none;border-bottom:1.5px solid var(--k)}.hero-row p{border-right:none;border-bottom:1.5px solid var(--k);padding-right:0}.hero-row div{padding-left:0}.inter{grid-template-columns:1fr 1fr}.links{gap:16px}}
+@media(max-width:760px){.wrap{padding:0 16px}.links a:not(.shop){display:none}.thumbs{grid-template-columns:1fr 1fr}.inter,.vaults{grid-template-columns:1fr}.sec{padding:64px 0}.hero-img figcaption{left:16px}.list li{grid-template-columns:96px 1fr}}
+@media(prefers-reduced-motion:reduce){.tick div{animation:none;padding-left:16px}.reveal{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
+<div class="tick" aria-hidden="true"><div>DOS HERMANOS &nbsp;✦&nbsp; PINTURA &nbsp;✦&nbsp; FOTOGRAFÍA &nbsp;✦&nbsp; ART DEALER &nbsp;✦&nbsp; RODDDFUTURE 1/1 — DROP 001 DISPONIBLE &nbsp;✦&nbsp; MÉXICO → WORLD &nbsp;✦&nbsp; DOS HERMANOS &nbsp;✦&nbsp; PINTURA &nbsp;✦&nbsp; FOTOGRAFÍA &nbsp;✦&nbsp; ART DEALER &nbsp;✦&nbsp; RODDDFUTURE 1/1 — DROP 001 DISPONIBLE &nbsp;✦&nbsp; MÉXICO → WORLD</div></div>
+<nav><div class="wrap nav-in">
+  <a class="wm" href="#top">DOS HERMANOS</a>
+  <div class="links"><a href="#somos">SOMOS</a><a href="#pintura">PINTURA</a><a href="#fotografia">FOTOGRAFÍA</a><a href="#dealer">DEALER</a><a href="#contacto">CONTACTO</a><a class="shop" href="catalogo">TIENDA 1/1 →</a></div>
+</div></nav>
 
-<nav>
-  <div class="nav-in">
-    <span>dos hermanos</span>
-    <div class="nav-links">
-      <a href="#somos">somos</a>
-      <a href="#pintura">pintura</a>
-      <a href="#fotografia">fotografía</a>
-      <a href="#interseccion">intersección</a>
-      <a href="#bovedas">bóvedas</a>
-      <a href="#dealer">dealer</a>
-      <a href="catalogo">tienda 1/1</a>
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="tags"><span class="q">“PINTURA” · “FOTOGRAFÍA” · “ART DEALER”</span><span class="q mid">MÉXICO → WORLD</span></div>
+    <h1><span>dos</span><span class="r">hermanos</span></h1>
+    <div class="hero-row">
+      <p>Rodrigo pinta. Diego fotografía. Un espacio para obra independiente que <b>no pide permiso</b> — y para mover la tuya.</p>
+      <div><a class="btn solid" href="catalogo">VER EL DROP 001 →</a><a class="btn" href="#dealer">MOVER MI OBRA</a></div>
     </div>
   </div>
-</nav>
-
-<header>
-  <h1 class="mark">
-    <span>dos</span>
-    <span class="b">hermanos</span>
-  </h1>
-  <p class="tagline">espacio de apertura multidisciplinario</p>
-  <p class="arrow">↓</p>
+  <figure class="hero-img"><img src="images/eurotour/mural.jpg" width="1394" height="928" alt="Mural de rodddfuture en el Wall of Fame de Amsterdam, Euro Tour 2026" fetchpriority="high"><figcaption>AMSTERDAM, NL · EURO TOUR ’26</figcaption></figure>
 </header>
 
-<!-- SOMOS -->
 <section class="sec" id="somos">
-  <div class="wrap">
-    <div class="split reveal">
-      <figure class="fig">
-        <img src="images/eurotour/mural-bn.jpg" alt="Mural de rodddfuture en Amsterdam, firmado Diego · Rods · Futuro, Euro Tour 2026">
-        <figcaption>amsterdam, 2026 · diego · rods · futuro</figcaption>
-      </figure>
-      <div>
-        <p class="kick">01 — somos</p>
-        <h2 style="margin:16px 0 26px">crecimos entre<br>las mismas paredes</h2>
-        <p class="body">Somos <b>Rodrigo Moreno</b> y <b>Diego Larios</b>. Hermanos. Crecimos en la misma casa, rodeados de obra que alguien de la familia había decidido colgar, y salimos de ahí con dos lenguajes distintos: uno pinta, el otro fotografía.</p>
-        <p class="body">Dos Hermanos es el espacio donde eso se abre. No una galería, no una tienda: un lugar multidisciplinario donde la obra se muestra completa, sin explicarse de más y sin pedir permiso.</p>
-        <p class="body">Y no queremos que sea sólo nuestro. <b>Creemos que la obra independiente se levanta junta o no se levanta.</b> Lo que empieza con dos hermanos está hecho para abrirse a quien también esté construyendo lo suyo.</p>
-      </div>
+  <div class="wrap split reveal">
+    <figure class="fig"><img src="images/eurotour/mural-bn.jpg" width="1394" height="754" alt="Mural de rodddfuture en Amsterdam, firmado Diego · Rods · Futuro" loading="lazy"></figure>
+    <div>
+      <div class="head"><span class="n">01 — SOMOS</span></div>
+      <h2>crecimos entre<br>las mismas <em>paredes.</em></h2>
+      <p class="body" style="margin-top:30px">Somos <b>Rodrigo Moreno</b> y <b>Diego Larios</b>. Hermanos. Crecimos en la misma casa, rodeados de obra que alguien de la familia había decidido colgar, y salimos de ahí con dos lenguajes distintos: uno pinta, el otro fotografía.</p>
+      <p class="body">Dos Hermanos es donde eso se abre. No una galería, no una tienda: un lugar donde la obra se muestra completa, sin explicarse de más. Y no es sólo nuestro: <b>la obra independiente se levanta junta o no se levanta.</b></p>
     </div>
   </div>
 </section>
 
-<!-- ÍNDICE -->
-<section class="index">
+<section class="shop-b" id="tienda">
   <div class="wrap reveal">
-    <p class="kick">índice</p>
-    <div class="idx">
-      <a href="#pintura"><span class="n">02</span><div class="t">pintura</div></a>
-      <a href="#fotografia"><span class="n">03</span><div class="t">fotografía</div></a>
-      <a href="#interseccion"><span class="n">04</span><div class="t">intersección</div></a>
-      <a href="#bovedas"><span class="n">05</span><div class="t">bóvedas</div></a>
+    <div class="top">
+      <div><p class="q" style="color:#9a968f;margin-bottom:18px">02 — TIENDA · DROP 001</p><img class="mk" src="images/marca/rodddfuture-blanco.png" width="830" height="74" alt="rodddfuture"></div>
+      <b>1/1</b>
     </div>
+    <p class="q meta">14 PINTURAS ORIGINALES · UNA DE CADA UNA · NO RESTOCK · ENVÍOS MX + WORLD</p>
+    <div class="thumbs"><a href="catalogo#no-01"><img src="images/catalogo/obra-01.jpg" width="697" height="832" alt="Pintura 1/1 de rodddfuture, no. 01" loading="lazy"></a><a href="catalogo#no-02"><img src="images/catalogo/obra-02.jpg" width="657" height="1070" alt="Pintura 1/1 de rodddfuture, no. 02" loading="lazy"></a><a href="catalogo#no-10"><img src="images/catalogo/obra-10.jpg" width="697" height="662" alt="Pintura 1/1 de rodddfuture, no. 10" loading="lazy"></a><a href="catalogo#no-11"><img src="images/catalogo/obra-11.jpg" width="665" height="803" alt="Pintura 1/1 de rodddfuture, no. 11" loading="lazy"></a></div>
+    <a class="btn solid" style="background:var(--red);border-color:var(--red);color:#fff" href="catalogo">VER EL DROP COMPLETO →</a>
   </div>
 </section>
 
-<!-- PINTURA -->
-<section class="sec dark" id="pintura">
-  <div class="wrap">
-    <div class="split reveal">
-      <div>
-        <p class="kick">02 — pintura</p>
-        <h2 style="margin:16px 0 10px">pintura</h2>
-        <p class="author">rodrigo moreno</p>
-        <p class="body">El trabajo existe antes que el encargo. Rodrigo pinta lo que está pintando, y a veces alguien lo ve y quiere que exista para su muro.</p>
-        <p class="body">Ese es el acuerdo: no se llega con una referencia para copiar. Se llega porque ya se vio el trazo y se confía en hacia dónde va.</p>
-        <p class="body">Marcas, espacios y proyectos que quieran trabajar con Rodrigo pueden hacerlo desde aquí. La plataforma existe para eso: que llegar a él sea directo.</p>
-        <ul class="svc">
-          <li><b>obra</b><span>Piezas disponibles y series en curso</span></li>
-          <li><b>encargo</b><span>A partir del cuerpo de trabajo, no de un brief</span></li>
-          <li><b>colaboración</b><span>Marcas, espacios y proyectos con criterio</span></li>
-          <li><b>escala</b><span>De caballete a muro completo</span></li>
-          <li><b>proceso</b><span>Se acuerda el espacio y la intención, no el resultado</span></li>
-        </ul>
-        <a class="btn" href="catalogo">rodddfuture 1/1 — drop 001</a>
-        <p class="ig"><a href="https://www.instagram.com/rodddfuture/" target="_blank" rel="noopener">@rodddfuture ↗</a></p>
-      </div>
-      <figure class="fig">
-        <img src="images/inter-02.jpg" alt="Fotografía intervenida con pintura por Rodrigo Moreno">
-        <figcaption>intervención sobre fotografía</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<!-- FOTOGRAFÍA -->
-<section class="sec" id="fotografia">
-  <div class="wrap">
-    <div class="split reveal">
-      <figure class="fig">
-        <img src="images/foto-01.jpg" alt="Sala de exposición, fotografía 35mm de Diego Larios">
-        <figcaption>sala de exposición · 35mm · natalia — disponible</figcaption>
-      </figure>
-      <div>
-        <p class="kick">03 — fotografía</p>
-        <h2 style="margin:16px 0 10px">fotografía<br>y curaduría</h2>
-        <p class="author">diego larios</p>
-        <p class="body">Fotografía de lugar, arquitectura y territorio. Y curaduría, que es la otra mitad del oficio: decidir qué se muestra, en qué orden, y qué se queda fuera.</p>
-        <p class="body">Quien contrata no llega con una lista de tomas. Llega porque vio cómo se mira desde aquí y quiere que su lugar se vea así.</p>
-        <ul class="svc">
-          <li><b>lugar</b><span>Arquitectura, propiedad y territorio</span></li>
-          <li><b>documento</b><span>Viaje y registro, obra propia</span></li>
-          <li><b>curaduría</b><span>Selección, secuencia y edición</span></li>
-          <li><b>prints</b><span>Edición limitada, numerada y firmada</span></li>
-        </ul>
-        <a class="btn" href="#contacto">hablemos de un proyecto</a>
-        <p class="ig"><a href="https://www.instagram.com/foreverrjung/" target="_blank" rel="noopener">@foreverrjung ↗</a></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- INTERSECCIÓN -->
-<section class="inter dark" id="interseccion">
-  <div class="wrap">
-    <div class="reveal">
-      <p class="kick">04 — intersección</p>
-      <h2 style="margin-top:16px;max-width:20ch">donde las dos<br>disciplinas se tocan</h2>
-      <p class="body" style="margin-top:24px">Una fotografía deja de ser sólo fotografía cuando alguien dibuja encima. Estas piezas son de los dos: uno la tomó, el otro la intervino. Ninguna se planeó — pasaron.</p>
-    </div>
-    <div class="inter-grid reveal">
-      <div class="inter-c">
-        <figure><img src="images/inter-01.jpg" alt="Sin título — oleaje. Fotografía de Diego Larios intervenida por Rodrigo Moreno" loading="lazy"></figure>
-        <div class="t">sin título — oleaje</div>
-        <div class="m">fotografía intervenida · a solicitud</div>
-      </div>
-      <div class="inter-c">
-        <figure><img src="images/inter-02.jpg" alt="Sin título — última luz. Fotografía de Diego Larios intervenida por Rodrigo Moreno" loading="lazy"></figure>
-        <div class="t">sin título — última luz</div>
-        <div class="m">fotografía intervenida · a solicitud</div>
-      </div>
-      <div class="inter-c">
-        <figure><img src="images/inter-03.jpg" alt="Sin título — venice. Fotografía de Diego Larios intervenida por Rodrigo Moreno" loading="lazy"></figure>
-        <div class="t">sin título — venice</div>
-        <div class="m">fotografía intervenida · a solicitud</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- BÓVEDAS -->
-<section class="bov dark" id="bovedas">
-  <div class="wrap">
-    <div class="reveal">
-      <p class="kick">05 — bóvedas</p>
-      <h2 style="margin-top:16px;max-width:18ch">las bóvedas<br>están cerradas</h2>
-      <p class="body" style="margin-top:24px">Cada bóveda se abre cuando hay obra suficiente para sostenerla. No antes. Y no siempre va a ser nuestra: <b>curamos, no descartamos.</b> Si una pieza pertenece aquí, pertenece.</p>
-    </div>
-
-    <div class="vaults reveal">
-      <div class="vault">
-        <span class="st">cerrada</span>
-        <span class="nm">bóveda fuera del formato</span>
-        <span class="cnt">próximamente</span>
-      </div>
-      <div class="vault">
-        <span class="st">cerrada</span>
-        <span class="nm">bóveda antes del muro</span>
-        <span class="cnt">próximamente</span>
-      </div>
-    </div>
-
-    <div class="bov-cta reveal">
-      <div>
-        <h3>avísame cuando abra</h3>
-        <p class="body">Cuando una bóveda abre, se avisa una vez y las piezas son pocas. Si quieres estar en esa lista, escribe.</p>
-        <a class="btn" href="https://wa.me/523122411693?text=Quiero%20entrar%20a%20la%20lista%20de%20la%20b%C3%B3veda" target="_blank" rel="noopener">entrar a la lista</a>
-      </div>
-      <div>
-        <h3>¿haces obra?</h3>
-        <p class="body">Si estás construyendo lo tuyo por tu cuenta, mándalo. Miramos todo lo que llega y respondemos siempre — el trabajo de alguien no se ignora.</p>
-        <a class="btn" href="https://wa.me/523122411693?text=Hola%2C%20quiero%20mostrarles%20mi%20obra" target="_blank" rel="noopener">mandar tu obra</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- DEALER -->
-<section class="sec" id="dealer">
-  <div class="wrap">
-    <div class="split reveal">
-      <div>
-        <p class="kick">06 — dealer</p>
-        <h2 style="margin:16px 0 26px">también somos<br>dealers de arte</h2>
-        <p class="body">Si tienes obra y quieres que se mueva, <b>estamos disponibles.</b> Pintura, fotografía, gráfica, piezas de colección: la vemos, te decimos con honestidad si podemos colocarla, y la llevamos con quien la va a valorar.</p>
-        <p class="body">Y si buscas una pieza —para tu casa, tu espacio o tu colección— te ayudamos a encontrarla. <b>Obra de colección: sólo en privado, bajo cita.</b></p>
-        <ul class="svc">
-          <li><b>vender</b><span>Movemos tu obra con coleccionistas y espacios</span></li>
-          <li><b>comprar</b><span>Te conseguimos la pieza que buscas</span></li>
-          <li><b>valuar</b><span>Te orientamos sobre precio y mercado</span></li>
-          <li><b>envíos</b><span>A todo México y el mundo</span></li>
-        </ul>
-        <a class="btn" href="https://wa.me/523122411693?text=Hola%2C%20tengo%20obra%20y%20me%20interesa%20que%20la%20muevan" target="_blank" rel="noopener">whatsapp +52 312 241 1693</a>
-        <p class="ig"><a href="https://www.instagram.com/foreverrjung/" target="_blank" rel="noopener">@foreverrjung ↗</a></p>
-      </div>
-      <figure class="fig">
-        <a href="catalogo"><img src="images/catalogo/obra-10.jpg" alt="“Fast life”, pintura original 1/1 de rodddfuture, disponible en Dos Hermanos" loading="lazy"></a>
-        <figcaption>rodddfuture 1/1 · <a href="catalogo" style="border-bottom:1px solid">ver el drop →</a></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACTO -->
-<section class="cont" id="contacto">
+<section class="sec" id="pintura">
   <div class="wrap reveal">
-    <p class="kick">07 — contacto</p>
-    <h2 style="margin-top:16px">escribir</h2>
-    <p class="body">Para hablar de una pieza, de una colaboración, o de lo que estés construyendo y quieras mostrar.</p>
-    <div class="mails">
-      <div class="mail-c">
-        <p class="who">rodrigo moreno · pintura</p>
-        <a href="https://www.instagram.com/rodddfuture/" target="_blank" rel="noopener">@rodddfuture</a>
+    <div class="head"><span class="n">03 — LOS DOS LENGUAJES</span><span class="q mid">ENCARGOS · COLABORACIONES · PRINTS</span></div>
+    <div class="two">
+      <div>
+        <h2 style="font-size:clamp(2rem,4.4vw,3.8rem)">pintura</h2>
+        <p class="who">RODRIGO MORENO · @RODDDFUTURE</p>
+        <p class="body">El trabajo existe antes que el encargo. Rodrigo pinta lo que está pintando — en tela, en muro o en piel — y a veces alguien lo ve y quiere que exista para su pared.</p>
+        <ul class="list">
+          <li><b>OBRA</b><span>Piezas 1/1 disponibles en la tienda</span></li>
+          <li><b>ENCARGO</b><span>A partir de su trabajo, no de un brief</span></li>
+          <li><b>MURAL</b><span>De caballete a muro completo</span></li>
+          <li><b>TATTOO</b><span>Custom, con cita</span></li>
+        </ul>
+        <div class="acts"><a class="btn solid" href="catalogo">VER OBRA →</a><a class="btn" href="https://www.instagram.com/rodddfuture/" target="_blank" rel="noopener">DM A @RODDDFUTURE ↗</a></div>
       </div>
-      <div class="mail-c">
-        <p class="who">diego larios · fotografía</p>
-        <a href="https://www.instagram.com/foreverrjung/" target="_blank" rel="noopener">@foreverrjung</a>
+      <div id="fotografia">
+        <h2 style="font-size:clamp(2rem,4.4vw,3.8rem)">fotografía</h2>
+        <p class="who">DIEGO LARIOS · @FOREVERRJUNG</p>
+        <p class="body">Fotografía de lugar, arquitectura y territorio, y curaduría: decidir qué se muestra, en qué orden y qué se queda fuera. Quien contrata llega porque vio cómo se mira desde aquí.</p>
+        <ul class="list">
+          <li><b>LUGAR</b><span>Arquitectura, propiedad y territorio</span></li>
+          <li><b>DOCUMENTO</b><span>Viaje y registro — el Euro Tour, por ejemplo</span></li>
+          <li><b>CURADURÍA</b><span>Selección, secuencia y edición</span></li>
+          <li><b>PRINTS</b><span>Edición limitada, numerada y firmada</span></li>
+        </ul>
+        <div class="acts"><a class="btn solid" href="https://wa.me/523122411693?text=Hola%20Diego%2C%20quiero%20hablar%20de%20un%20proyecto%20de%20fotograf%C3%ADa" target="_blank" rel="noopener">HABLEMOS →</a><a class="btn" href="https://www.instagram.com/foreverrjung/" target="_blank" rel="noopener">@FOREVERRJUNG ↗</a></div>
       </div>
     </div>
-    <p style="margin-top:48px">
-      <a class="btn" href="https://wa.me/523122411693" target="_blank" rel="noopener">whatsapp +52 312 241 1693</a>
-    </p>
   </div>
 </section>
 
-<footer class="dark">
-  <div class="wrap f-in">
-    <span>© 2026 dos hermanos</span>
-    <span>méxico</span>
+<section class="sec" id="interseccion">
+  <div class="wrap reveal">
+    <div class="head"><span class="n">04 — INTERSECCIÓN</span><span class="q mid">FOTOGRAFÍA INTERVENIDA · A SOLICITUD</span></div>
+    <h2 style="margin-bottom:22px">donde las dos<br>disciplinas <em>se tocan.</em></h2>
+    <p class="body" style="margin-bottom:46px">Una fotografía deja de ser sólo fotografía cuando alguien dibuja encima. Uno la tomó, el otro la intervino. Ninguna se planeó — pasaron.</p>
+    <div class="inter">
+      <div><figure><img src="images/inter-01.jpg" width="500" height="500" alt="Sin título — oleaje. Fotografía de Diego Larios intervenida por Rodrigo Moreno" loading="lazy"></figure><h3>“OLEAJE”</h3><p class="cap">FOTO INTERVENIDA · A SOLICITUD</p></div>
+      <div><figure><img src="images/inter-02.jpg" width="1375" height="1375" alt="Sin título — última luz. Fotografía de Diego Larios intervenida por Rodrigo Moreno" loading="lazy"></figure><h3>“ÚLTIMA LUZ”</h3><p class="cap">FOTO INTERVENIDA · A SOLICITUD</p></div>
+      <div><figure><img src="images/inter-03.jpg" width="1375" height="1375" alt="Sin título — venice. Fotografía de Diego Larios intervenida por Rodrigo Moreno" loading="lazy"></figure><h3>“VENICE”</h3><p class="cap">FOTO INTERVENIDA · A SOLICITUD</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="dealer">
+  <div class="wrap split reveal">
+    <div>
+      <div class="head"><span class="n">05 — DEALER</span></div>
+      <h2>también somos<br><em>dealers de arte.</em></h2>
+      <p class="body" style="margin-top:30px">Si tienes obra y quieres que se mueva, <b>estamos disponibles.</b> Pintura, fotografía, gráfica, piezas de colección: la vemos, te decimos con honestidad si podemos colocarla, y la llevamos con quien la va a valorar.</p>
+      <p class="body">¿Buscas una pieza para tu casa, tu espacio o tu colección? Te ayudamos a encontrarla. <b>Obra de colección: sólo en privado, bajo cita.</b></p>
+      <ul class="list">
+        <li><b>VENDER</b><span>Movemos tu obra con coleccionistas y espacios</span></li>
+        <li><b>COMPRAR</b><span>Te conseguimos la pieza que buscas</span></li>
+        <li><b>VALUAR</b><span>Te orientamos sobre precio y mercado</span></li>
+        <li><b>ENVÍOS</b><span>A todo México y el mundo</span></li>
+      </ul>
+      <div class="acts"><a class="btn solid" href="https://wa.me/523122411693?text=Hola%2C%20tengo%20obra%20y%20me%20interesa%20que%20la%20muevan" target="_blank" rel="noopener">WHATSAPP +52 312 241 1693 →</a><a class="btn" href="https://www.instagram.com/foreverrjung/" target="_blank" rel="noopener">@FOREVERRJUNG ↗</a></div>
+    </div>
+    <figure class="fig" style="background:#151515"><img src="images/eurotour/paris-bn.jpg" width="1394" height="754" alt="Personaje de rodddfuture en un muro de París" loading="lazy"><figcaption>PARIS, FR · EURO TOUR ’26</figcaption></figure>
+  </div>
+</section>
+
+<section class="sec dark" id="bovedas" style="border-top:1px solid #222">
+  <div class="wrap reveal">
+    <div class="head"><span class="n">06 — BÓVEDAS</span><span class="q" style="color:#9a968f">CURAMOS, NO DESCARTAMOS</span></div>
+    <h2>las bóvedas<br>están <em>cerradas.</em></h2>
+    <p class="body" style="margin-top:26px">Cada bóveda se abre cuando hay obra suficiente para sostenerla. No antes. Y no siempre va a ser nuestra: si una pieza pertenece aquí, pertenece.</p>
+    <div class="vaults">
+      <div class="vault"><span class="st">CERRADA</span><span class="nm">bóveda fuera del formato</span><span class="cnt">PRÓXIMAMENTE</span></div>
+      <div class="vault"><span class="st">CERRADA</span><span class="nm">bóveda antes del muro</span><span class="cnt">PRÓXIMAMENTE</span></div>
+    </div>
+    <div class="acts"><a class="btn solid" href="https://wa.me/523122411693?text=Quiero%20entrar%20a%20la%20lista%20de%20la%20b%C3%B3veda" target="_blank" rel="noopener">AVÍSAME CUANDO ABRA →</a><a class="btn" href="https://wa.me/523122411693?text=Hola%2C%20quiero%20mostrarles%20mi%20obra" target="_blank" rel="noopener">¿HACES OBRA? MÁNDALA</a></div>
+  </div>
+</section>
+
+<section class="sec" id="contacto" style="border-bottom:none">
+  <div class="wrap reveal">
+    <div class="head"><span class="n">07 — CONTACTO</span><span class="q mid">RESPONDEMOS SIEMPRE</span></div>
+    <h2>escríbenos.</h2>
+    <p class="body" style="margin:24px 0 40px">Para una pieza, un encargo, una colaboración o lo que estés construyendo. Escríbele directo al artista o a Diego, como prefieras.</p>
+    <div class="contacts">
+      <div>
+        <p class="q mid">PINTURA · TATTOO · MURAL</p>
+        <a class="big" href="https://www.instagram.com/rodddfuture/" target="_blank" rel="noopener">@rodddfuture ↗</a>
+        <p class="body">Rodrigo Moreno — directo por DM.</p>
+      </div>
+      <div>
+        <p class="q mid">FOTOGRAFÍA · DEALER · TIENDA</p>
+        <a class="big" href="https://wa.me/523122411693" target="_blank" rel="noopener">+52 312 241 1693 ↗</a>
+        <p class="body">Diego Larios — WhatsApp o <a href="https://www.instagram.com/foreverrjung/" target="_blank" rel="noopener" style="border-bottom:1.5px solid">@foreverrjung</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="wm">dos hermanos</p>
+    <div class="f-in"><span>© 2026 DOS HERMANOS</span><a href="catalogo">RODDDFUTURE 1/1 · DROP 001 →</a><span>MÉXICO → WORLD</span></div>
   </div>
 </footer>
-
 <script>
 if('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-  var io=new IntersectionObserver(function(es){
-    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
-  },{threshold:.08});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.06});
   document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
-}else{
-  document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
-}
+}else{document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});}
 </script>
-
 </body>
 </html>
