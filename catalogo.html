@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://doshermanos.art/catalogo">
 <meta property="og:title" content="rodddfuture 1/1 — DROP 001">
 <meta property="og:description" content="14 pinturas originales. Una de cada una. No restock.">
-<meta property="og:image" content="https://doshermanos.art/images/catalogo/obra-01.jpg">
+<meta property="og:image" content="https://doshermanos.art/images/eurotour/proceso.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,7 +35,22 @@ a{color:inherit;text-decoration:none}
 nav{border-bottom:2px solid var(--k)}
 .nav-in{display:flex;justify-content:space-between;align-items:center;height:56px;font-size:11px;font-weight:600;letter-spacing:.12em}
 .logo{background:var(--red);color:var(--w);font-weight:900;font-style:italic;font-size:15px;letter-spacing:-.01em;padding:5px 10px 6px}
-header{padding:70px 0 54px;border-bottom:2px solid var(--k)}
+.hero{position:relative;height:min(88vh,860px);min-height:520px;background:#111 url(images/eurotour/proceso.jpg) center 30%/cover no-repeat;color:var(--w);display:flex;align-items:flex-end}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,0) 35%,rgba(0,0,0,.72) 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-bottom:40px}
+.hero h1{color:var(--w)}
+.cap{position:absolute;right:32px;top:22px;z-index:1;font-size:10.5px;font-weight:600;letter-spacing:.14em;color:rgba(255,255,255,.85)}
+.intro{padding:44px 0 54px;border-bottom:2px solid var(--k)}
+.tour{background:var(--k);color:var(--w);padding:90px 0 100px}
+.tour .q{color:#aaa}
+.tour h2{font-size:clamp(2rem,5.4vw,4.6rem);font-weight:900;letter-spacing:-.055em;line-height:.92;margin:14px 0 46px;max-width:14ch}
+.tour h2 span{color:var(--red)}
+.lb{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(150px,18vw,260px);gap:10px}
+.lb figure{position:relative;overflow:hidden;background:#151515}
+.lb img{width:100%;height:100%;object-fit:cover}
+.lb figcaption{position:absolute;left:10px;bottom:9px;font-size:10px;font-weight:800;letter-spacing:.12em;background:var(--w);color:var(--k);padding:3px 7px}
+.lb .w2{grid-column:span 2}.lb .h2{grid-row:span 2}
+.tour .note{margin-top:34px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:11px;font-weight:600;letter-spacing:.12em;color:#999}
 .q{font-size:12px;font-weight:600;letter-spacing:.1em}
 h1{font-weight:900;font-size:min(10.6vw,11rem);line-height:.84;letter-spacing:-.065em;margin:18px 0 0;text-transform:uppercase}
 h1 sup{font-size:.28em;letter-spacing:-.02em;vertical-align:top;position:relative;top:.25em;color:var(--red)}
@@ -71,24 +86,31 @@ h1 sup{font-size:.28em;letter-spacing:-.02em;vertical-align:top;position:relativ
 .how h3{margin:10px 0 10px;font-size:1.5rem;font-weight:900;letter-spacing:-.03em}
 .how p{font-size:15px;line-height:1.6;color:#444}
 .how a{border-bottom:2px solid var(--k)}
-.end{background:var(--k);color:var(--w);padding:80px 0 64px}
+.end{background:#000 url(images/eurotour/mascara.jpg) center 25%/cover no-repeat;color:var(--w);padding:140px 0 56px;position:relative}
+.end::before{content:'';position:absolute;inset:0;background:rgba(0,0,0,.62)}
+.end .wrap{position:relative}
 .end p.big{font-size:clamp(2.2rem,7vw,6rem);font-weight:900;letter-spacing:-.06em;line-height:.9}
 .end p.big span{color:var(--red)}
 .f-in{margin-top:56px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:11px;font-weight:600;letter-spacing:.12em;color:#888}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--red);color:#fff;font-size:11px;font-weight:800;letter-spacing:.14em;padding:13px 22px;opacity:0;transition:all .25s;pointer-events:none}
 .toast.on{opacity:1;transform:translate(-50%,0)}
-@media(max-width:1050px){.grid{grid-template-columns:1fr 1fr}.how{grid-template-columns:1fr}.how div,.how div+div{border-right:none;border-bottom:2px solid var(--k);padding:32px 0}}
-@media(max-width:640px){.wrap{padding:0 16px}.grid{grid-template-columns:1fr;gap:48px}header{padding:44px 0 40px}.spec{display:grid;grid-template-columns:1fr 1fr}.spec div:nth-child(2){border-right:none}.spec div:nth-child(-n+2){border-bottom:2px solid var(--k)}}
+@media(max-width:1050px){.lb{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr 1fr}.how{grid-template-columns:1fr}.how div,.how div+div{border-right:none;border-bottom:2px solid var(--k);padding:32px 0}}
+@media(max-width:640px){.wrap{padding:0 16px}.grid{grid-template-columns:1fr;gap:48px}.hero{height:78vh;min-height:460px}.cap{right:16px}.lb{grid-auto-rows:150px}.spec{display:grid;grid-template-columns:1fr 1fr}.spec div:nth-child(2){border-right:none}.spec div:nth-child(-n+2){border-bottom:2px solid var(--k)}}
 @media(prefers-reduced-motion:reduce){.tick div{animation:none;padding-left:16px}}
 </style>
 </head>
 <body>
 <div class="tick" aria-hidden="true"><div>RODDDFUTURE 1/1 &nbsp;✦&nbsp; DROP 001 &nbsp;✦&nbsp; 14 PIEZAS &nbsp;✦&nbsp; UNA DE CADA UNA &nbsp;✦&nbsp; NO RESTOCK &nbsp;✦&nbsp; ENVÍOS MX + WORLD &nbsp;✦&nbsp; COPEA POR WHATSAPP &nbsp;✦&nbsp; RODDDFUTURE 1/1 &nbsp;✦&nbsp; DROP 001 &nbsp;✦&nbsp; 14 PIEZAS &nbsp;✦&nbsp; UNA DE CADA UNA &nbsp;✦&nbsp; NO RESTOCK &nbsp;✦&nbsp; ENVÍOS MX + WORLD &nbsp;✦&nbsp; COPEA POR WHATSAPP</div></div>
 <nav><div class="wrap nav-in"><a class="logo" href="/">rodddfuture</a><a href="https://www.instagram.com/rodddfuture/" target="_blank" rel="noopener">@RODDDFUTURE ↗</a></div></nav>
-<header>
+<header class="hero">
+  <span class="cap">“EURO TOUR ’26” — AMSTERDAM, NL</span>
   <div class="wrap">
     <p class="q">“PAINTING” &nbsp;·&nbsp; “FOR YOUR WALL” &nbsp;·&nbsp; “NOT A PRINT”</p>
     <h1>rodddfuture<sup>1/1</sup></h1>
+  </div>
+</header>
+<section class="intro">
+  <div class="wrap">
     <div class="spec">
       <div>DROP<b>001</b></div><div>PIEZAS<b>14</b></div><div>EDICIÓN<b>1/1</b></div><div>RESTOCK<b>NUNCA</b></div>
     </div>
@@ -99,7 +121,7 @@ h1 sup{font-size:.28em;letter-spacing:-.02em;vertical-align:top;position:relativ
       <button class="btn sh" data-id="" data-t="rodddfuture 1/1 — DROP 001" type="button">COPIAR LINK</button>
     </div>
   </div>
-</header>
+</section>
 <main class="wrap">
   <section class="grid">
     <article class="pz" id="no-01">
@@ -229,6 +251,23 @@ h1 sup{font-size:.28em;letter-spacing:-.02em;vertical-align:top;position:relativ
       <div class="acts"><a class="btn buy" href="https://wa.me/523122411693?text=Quiero%20copear%20la%20NO.14%20%E2%80%9CL%C3%81MINA%E2%80%9D%20de%20rodddfuture%20%281/1%29.%20https%3A//doshermanos.art/catalogo%23no-14" target="_blank" rel="noopener">COPEAR →</a><button class="btn sh" data-id="no-14" data-t="“LÁMINA”" type="button">COMPARTIR</button></div>
     </article>
   </section>
+  </main>
+<section class="tour">
+  <div class="wrap">
+    <p class="q">“EURO TOUR ’26” &nbsp;·&nbsp; “FIELD NOTES”</p>
+    <h2>pintado en la calle.<br><span>hecho para tu pared.</span></h2>
+    <div class="lb">
+      <figure class="w2 h2"><img src="images/eurotour/mural.jpg" alt="Mural de rodddfuture en el Wall of Fame de Amsterdam, firmado Diego · Rods · Futuro" loading="lazy"><figcaption>AMSTERDAM, NL</figcaption></figure>
+      <figure><img src="images/eurotour/mascara.jpg" alt="Retrato en blanco y negro frente a graffiti en Amsterdam" loading="lazy"><figcaption>“NO FACE”</figcaption></figure>
+      <figure class="h2"><img src="images/eurotour/crew-bn.jpg" alt="Diego y Rodrigo en Tempelhof, Berlín" loading="lazy"><figcaption>BERLIN, DE</figcaption></figure>
+      <figure><img src="images/eurotour/spray.jpg" alt="rodddfuture pintando con aerosol en Amsterdam" loading="lazy"><figcaption>“IN PROGRESS”</figcaption></figure>
+      <figure class="w2"><img src="images/eurotour/noche.jpg" alt="Noche en Berlín durante el Euro Tour" loading="lazy"><figcaption>TEMPELHOF</figcaption></figure>
+      <figure class="w2"><img src="images/eurotour/mural-bn.jpg" alt="Mural terminado de rodddfuture en blanco y negro" loading="lazy"><figcaption>DIEGO · RODS · FUTURO</figcaption></figure>
+    </div>
+    <div class="note"><span>AMSTERDAM → BERLIN</span><span>FOTO: @FOREVERRJUNG</span></div>
+  </div>
+</section>
+<main class="wrap">
   <section class="how">
     <div><span class="n">01</span><h3>COPEA</h3><p>Toca <b>COPEAR</b> en la pieza. Nos llega por WhatsApp con su número.</p></div>
     <div><span class="n">02</span><h3>APÁRTALA</h3><p>Te mandamos medidas, precio y fotos de detalle. Se aparta con anticipo, y se le da a quien la aparte primero.</p></div>
